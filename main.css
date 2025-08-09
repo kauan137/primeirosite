@@ -1,0 +1,35 @@
+.btn {color: var(--btnfontcolor);
+background-color: var(--btnbg);
+position: absolute;
+color: 26px;
+left: 250px;
+height: 50px;
+width: 58px;
+border-radius: 50%;
+border: none;
+color: var(--btnFontColor);
+background-color: var(--btnBg);
+}
+.light-theme {
+--bg: var(--green);
+--fontColor: var(--black);
+--btnBg: var (--black);
+;
+}
+.dark-theme {
+--bg: var (--black);
+--fontColor: var(--green);
+
+
+}
+.btn :focus {outline-style: none; }
+.light-theme{
+color :rgb(233, 1, 1);
+background: #000000;
+:root {
+    --green: #00FF00;
+    --white :#ffffff;
+}--black : #000000;
+}
+
+
